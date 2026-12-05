@@ -13,7 +13,7 @@
     <body>
 
 
-    <nav class="sideMenu">
+    <nav class="sideMenu" id="navBar">
       <h1 class="title">Café Shoppé</h1>
         <ul>
         <li onclick="changePage(`home`)"> Home </li>
@@ -25,9 +25,21 @@
 
 <p class="authHint">Sign up or Login!</p>
 
+<div class="bottom">
+
+    <button class="collapse" onclick="navcontrol(true)"><</button>
+
 <div class="auth">
     <h3>Guest</h3>
     <div class="lineD"></div>
+</div>
+
+</div>
+    </nav>
+
+        <nav class="showBtn" id="showBtnSide">
+<div class="btnShow">
+    <button class="collapse" onclick="navcontrol(false)">></button>
 </div>
 
     </nav>
@@ -146,3 +158,5 @@
     </html>
 
         <script src="./js/menu.js"></script>
+
+        

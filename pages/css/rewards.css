@@ -7,12 +7,20 @@
 body{
 display: flex;
 align-items: flex-start;
-gap: 0px;
-max-width: 1200px;
+justify-content: center;
+width: 100%;
+gap: 45px;
 margin: 0 auto;
-padding: 20px;
+padding: 20px 20px 20px 219px;
 background-color:#E6DBCD;
 flex-direction: row;
+scrollbar-width: 1px;
+-webkit-overflow-scrolling: inherit;
+transition: padding-left 0.3s ease;
+}
+
+body.nav-hidden{
+    padding-left: 20px;
 }
 
 .sideMenu{
@@ -33,6 +41,23 @@ flex-direction: row;
 
 }
 
+.showBtn{
+    background-color: transparent;
+    border-radius: 25px;
+    position:fixed;
+    top: 24px;
+    left:24px;
+    width:150px;
+    height: calc(100vh - 48px);
+    display: flex;
+    align-items: flex-end;
+    justify-self: left;
+    margin-right: 75%;
+    padding-top: 10px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    display: none;
+}
 .sideMenu ul{
 list-style: none;
 margin: 0;
@@ -67,13 +92,60 @@ gap: clamp(16px, 3.2vh, 32px);
     flex-direction: row;
     align-items: center;
     gap: 3px;
-    margin-top: auto;
-    margin-bottom: 5%;
+    width: 75%;
+    align-self: flex-end;
+    margin-left: auto;
+    margin-right: 5%;
+
 
 }
 
+.btnShow{
+    background-color: #4C5335;
+    border-radius: 1000px;
+    padding: 7px;
+    padding-right: 0 !important;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0px;
+    width: 25%;
+    height: 5%;
+    align-self: flex-end;
+    margin-bottom: 5px;
+
+
+}
+
+.collapse{
+background-color: transparent;
+border: none;
+width: 15%;
+height: 100%;
+font-size: xx-large;
+font-family: "Gloock", "Sans-Serif";
+border-radius: 500px;
+color: #B4A99B;
+display: inline-flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 10px 12px !important;
+}
+
+.bottom{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3px;
+    width: 100%;
+    margin-top: auto;
+    margin-bottom: 5%;
+}
+
+
 .lineD{
-    width: 60px;
+    width: 75px;
     height: 3px;
     background-color:#4C5335;
     border-radius: 25px;
@@ -92,7 +164,7 @@ h3{
 }
 
 .pageContent{
-margin-left: 269px;
+margin-left: 100px;
 flex:1;
 min-width: 0;
 
@@ -124,7 +196,7 @@ gap: 25px;
     justify-content: left;
     gap: 10px;
     align-items: center;
-    font-size: x-large;
+    font-size: clamp(6px,3cqi,25px);
 
 }
 
@@ -132,7 +204,7 @@ gap: 25px;
         background-color: #4C5335;
         background-size: cover;
         background-position: center;
-    padding:15px;
+    padding:15px 15px 15px 6px;
     width: 20% ;
     height: 100%;
     margin-top: 10px;
@@ -141,9 +213,9 @@ gap: 25px;
     border-radius: 25px;
     color: #E6DBCD;
     font-family: "Caprasimo","Sans-Serif";
- 
+    font-weight: 400;
     gap: 4px;
-    font-size: clamp(6px,3cqi,35px);
+    font-size: clamp(0px,3cqi,35px) !important;
     align-items: center;
 
 
@@ -165,7 +237,7 @@ gap: 25px;
     gap: 0px !important;
 }
 
-button{
+.rewardBtn{
     width: 50%;
     height: 100%;
     min-height: 55px;

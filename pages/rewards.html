@@ -12,12 +12,11 @@
 
     <body>
 
-
-    <nav class="sideMenu">
+ <nav class="sideMenu" id="navBar">
       <h1 class="title">Café Shoppé</h1>
         <ul>
         <li onclick="changePage(`home`)"> Home </li>
-        <li onclick="changePage(`menu`)""> Menu </li>
+        <li  onclick="changePage(`menu`)"> Menu </li>
         <li class="current"> Rewards </li>
         <li> FAQ </li>
         <li> Contact Us </li>
@@ -25,12 +24,26 @@
 
 <p class="authHint">Sign up or Login!</p>
 
+<div class="bottom">
+
+    <button class="collapse" onclick="navcontrol(true)"><</button>
+
 <div class="auth">
     <h3>Guest</h3>
     <div class="lineD"></div>
 </div>
 
+</div>
     </nav>
+
+        <nav class="showBtn" id="showBtnSide">
+<div class="btnShow">
+    <button class="collapse" onclick="navcontrol(false)">></button>
+</div>
+
+    </nav>
+
+
 
     <div class="pageContent">
         
@@ -41,8 +54,9 @@
       
       <div class="hint">
         <div class="item">
-<text>XXX Points</text>         
+<text>XXX </br> Points</text>         
         </div>
+        
         <div>
 Earn <strong>5 Points</strong> per dollar spent
     </br>
@@ -59,25 +73,25 @@ Points are non-transferable
         <div class="rewardItem">
             <h3>Free Coffee</h3>
             <h2>200 Points</h2>
-            <button>Reedem</button>
+            <button class="rewardBtn">Reedeem</button>
         </div>
 
     <div class="rewardItem">
             <h3>Free Coffee</h3>
             <h2>200 Points</h2>
-            <button>Reedem</button>
+            <button class="rewardBtn">Reedeem</button>
         </div>
 
             <div class="rewardItem">
             <h3>Free Coffee</h3>
             <h2>200 Points</h2>
-            <button>Reedem</button>
+            <button class="rewardBtn">Reedeem</button>
         </div>
 
             <div class="rewardItem">
             <h3>Free Coffee</h3>
             <h2>200 Points</h2>
-            <button>Reedem</button>
+            <button class="rewardBtn">Reedeem</button>
         </div> 
     </div>
     
